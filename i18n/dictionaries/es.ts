@@ -57,16 +57,18 @@ export const es = {
       "¡Hola! Quiero información para planear mi visita a El Gran T´Zunun.",
     viewPackagesCta: "Ver Tarifas y Paquetes",
     slideAriaPrefix: "Ir al slide",
+    prevSlideAria: "Imagen anterior",
+    nextSlideAria: "Siguiente imagen",
     slides: [
       {
         id: "slide-1",
-        image: "/images/hero-zipline.svg",
-        caption: "Vuelo en tirolesa sobre la selva maya",
+        image: "/images/hero-tirolesa.webp",
+        caption: "Aventura en la tirolesa sobre la selva de El Gran T´Zunun",
       },
       {
         id: "slide-2",
-        image: "/images/senderos-selva.svg",
-        caption: "Senderos verdes y ríos de la península",
+        image: "/images/hero2.webp",
+        caption: "Vista aérea de El Gran T´Zunun rodeado de selva maya",
       },
     ],
     trustBadges: [
@@ -91,30 +93,30 @@ export const es = {
       "Diseñado para despertar todos tus sentidos. Desde la adrenalina pura en lo alto de los árboles hasta retos de destreza y exploración en aguas sagradas subterráneas.",
     items: [
       {
-        id: "tirolesas",
-        title: "Tirolesas",
-        category: "Adrenalina Pura",
-        categoryColor: "emerald",
-        description:
-          "Cruza 850 metros de pura adrenalina a más de 35 metros de altura en dos tirolesas continuas. Disfruta la emoción de volar a toda velocidad con las mejores vistas panorámicas de la naturaleza e infraestructura 100% segura.",
-        image: "/images/hero-zipline.svg",
-        colSpan: "two-thirds",
-        ctaText: "Preguntar por tirolesas",
-        whatsappMessage:
-          "Hola, quiero información sobre el circuito de Tirolesas en El Gran T´Zunun.",
-      },
-      {
         id: "exatlon",
         title: "Exatlón",
         category: "Desafío Físico",
         categoryColor: "secondary",
         description:
           "Pon a prueba tu equilibrio y destreza en nuestra torre hexagonal de dos niveles, apta para niños (desde 5 años) y adultos. Un circuito de retos aéreos 100% asegurado, perfecto para liberar estrés y disfrutar en equipo.",
+        image: "/images/exatlon.webp",
         iconName: "Zap",
-        colSpan: "one-third",
+        colSpan: "two-thirds",
         ctaText: "Consultar requerimientos",
         whatsappMessage:
           "Hola, quiero información sobre el circuito Exatlón en El Gran T´Zunun.",
+      },
+      {
+        id: "tirolesas",
+        title: "Tirolesas",
+        category: "Adrenalina Pura",
+        categoryColor: "emerald",
+        description:
+          "Cruza 850 metros de pura adrenalina a más de 35 metros de altura en dos tirolesas continuas. Disfruta la emoción de volar a toda velocidad con las mejores vistas panorámicas de la naturaleza e infraestructura 100% segura.",
+        colSpan: "one-third",
+        ctaText: "Preguntar por tirolesas",
+        whatsappMessage:
+          "Hola, quiero información sobre el circuito de Tirolesas en El Gran T´Zunun.",
       },
       {
         id: "rapel",
@@ -183,7 +185,7 @@ export const es = {
         categoryColor: "secondary",
         description:
           "Refréscate tras la aventura en nuestras dos albercas diseñadas para toda la familia. Un espacio limpio, cómodo y seguro con tecnología de filtración sustentable que cuida y optimiza los recursos naturales del parque.",
-        image: "/images/cenote-sagrado.svg",
+        image: "/images/alberca.webp",
         colSpan: "two-thirds",
         ctaText: "Ver detalles de albercas",
         whatsappMessage:
@@ -723,47 +725,59 @@ export const es = {
     eyebrow: "Descanso en la Selva",
     title: "Hospedaje & Zona de Camping",
     description:
-      "Duerme arrullado por el susurro de las hojas y despierta con el canto de aves endémicas. Confort rústico en total armonía con el entorno.",
+      "Duerme rodeado de naturaleza sin renunciar a la comodidad. Elige entre nuestras habitaciones equipadas o vive la experiencia bajo las estrellas.",
     checkAvailabilityCta: "Consultar disponibilidad en WhatsApp",
     items: [
       {
-        id: "cabana-selva",
-        title: "Habitación Confort Selva",
-        badge: "Cabaña Rústica",
+        id: "habitacion-estandar",
+        title: "Habitación Estándar",
+        badge: "Confort Esencial",
         badgeType: "rustic",
         description:
-          "Cama King, aire acondicionado, baño privado con agua caliente y balcón con vistas a la flora silvestre.",
+          "Descanso cómodo y regenerativo con cama matrimonial, aire acondicionado y agua caliente. Disponible con desayuno, plan todo incluido o paquetes con Tirolesa y Exatlón.",
         image:
           "https://lh3.googleusercontent.com/aida-public/AB6AXuBqbB6ew6NH8OP9Az002PLE0OFO_hCsZ8jHzH2-pedcIVe1il2cfUqyGhOO7WxyG3F_-dpb1MBPtLs4tJaLT-twMSsD_3gLQARgYHRxnz8z_9jNTCcM6G7_kwVslv_GbhejZuf95vMh2iUPgo7O9ptNIBMpd_dv8hHrJ0994VWwsMXZ_HwwdLZyD-EKehe_bNWWPaobCdqer5dQtykwYcLo_SseEPuRW6hxwTU63Wok4qMHiSKvtfb3sO_t1CRnnFH4Vg",
-        amenities: ["Aire Acondicionado", "Wi-Fi en Cabaña", "Terraza Privada"],
+        amenities: [
+          "Cama Matrimonial",
+          "A/C y Agua Caliente",
+          "Desayuno o Todo Incluido",
+        ],
         whatsappMessage:
-          "Hola, quiero cotizar la Habitación Confort Selva en El Gran T´Zunun.",
+          "Hola, quiero consultar disponibilidad y tarifas de la Habitación Estándar en El Gran T´Zunun.",
       },
       {
-        id: "suite-glamping",
-        title: "Suite Glamping & Jacuzzi",
-        badge: "Experiencia Romántica",
+        id: "habitacion-suite",
+        title: "Habitación Suite",
+        badge: "Amplitud & Familia",
         badgeType: "romantic",
         description:
-          "El balance supremo entre naturaleza y exclusividad. Jacuzzi exterior privado bajo el cielo estrellado y desayuno a la cama incluido.",
+          "Máximo confort con cama King Size, aire acondicionado y agua caliente. Ideal para parejas o familias, con opciones de desayuno, alimentos incluidos y actividades extremas.",
         image:
           "https://lh3.googleusercontent.com/aida-public/AB6AXuBs_BRBxS2U8U_Toi_WSGqUfvxRuGWVBnf1Q4P0BjrJgFNxTloMBRLxx73bwLpHfosEzUDvnLqSgtX9NKQjetES4z7YhcWR-jHSEvSz3jWAAWGg2QWXqTzBcHdN1fh247UJjnajXDR6Nj8tm0AuuuHQXTOLvzDkDe_RUWG2h5FOgfEcfb1_45SrC7xjVPmKVdbCO1qqF3pmci5Xrg8Vo_MLkx0hBCz6qHQBNh-PYR0ThHYPEFflRHHr",
-        amenities: ["Jacuzzi Privado", "Desayuno Gourmet", "Copa de Bienvenida"],
+        amenities: [
+          "Cama King Size",
+          "A/C y Agua Caliente",
+          "Ideal para Familias",
+        ],
         whatsappMessage:
-          "Hola, quiero cotizar la Suite Glamping & Jacuzzi en El Gran T´Zunun.",
+          "Hola, quiero consultar disponibilidad y tarifas de la Habitación Suite en El Gran T´Zunun.",
       },
       {
-        id: "camping-hamacas",
-        title: "Zona de Camping & Hamacas",
+        id: "zona-camping",
+        title: "Zona de Camping",
         badge: "Eco-Aventura",
         badgeType: "eco",
         description:
-          "Espacio delimitado y vigilado 24/7 con regaderas ecológicas, sanitarios limpios, zona de fogata comunitaria y área de hamacas mayas.",
+          "Duerme bajo las estrellas en un entorno natural seguro. Trae tu propia casa de campaña o renta equipo para 2 a 5 personas con colchoneta, sanitarios, alberca y tarifas para grupos.",
         image:
           "https://lh3.googleusercontent.com/aida-public/AB6AXuA1J09fU08SVyz2FvuLQo3bqARfCZm4qBiu1vVD0DFI_CYUVL-c6US28xue5O1tvwz_0AOtqL-BwHzxB4BH3bnr4SxaFOfW9EF4YfYSwwvb6uwiwfvfMuNpCIuMKw4CAdljHTdxEgXLMeH4Y_L463ZqgZ5fijKMwnFAJRMOHVB7Kbvi00CiJKrduURbusLjltJwuZAhEg81N7BdAFjiSRYHN2xpI7ODYaJwAIkd-oGhCWkafil07qBv",
-        amenities: ["Seguridad 24/7", "Baños & Regaderas", "Fogata Nocturna"],
+        amenities: [
+          "Renta (2 a 5 Personas)",
+          "Alberca y Sanitarios",
+          "Grupos y Scouts",
+        ],
         whatsappMessage:
-          "Hola, quiero información y reservar espacio en la Zona de Camping & Hamacas en El Gran T´Zunun.",
+          "Hola, quiero información y reservar espacio en la Zona de Camping en El Gran T´Zunun.",
       },
     ] as LodgingOption[],
   },

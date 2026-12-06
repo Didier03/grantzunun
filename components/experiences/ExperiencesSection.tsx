@@ -22,7 +22,7 @@ export function ExperiencesSection() {
   };
 
   return (
-    <section className="w-full py-24 bg-[#f2f4f6] scroll-mt-24" id="experiencias">
+    <section className="w-full pt-20 pb-10 md:pb-12 bg-[#f2f4f6] scroll-mt-24" id="experiencias">
       <div className="max-w-[1280px] mx-auto px-6 md:px-12">
         {/* Section Header */}
         <div className="flex flex-col md:flex-row justify-between items-start md:items-end mb-14 gap-6">

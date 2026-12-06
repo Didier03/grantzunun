@@ -47,16 +47,18 @@ export const en: Dictionary = {
       "Hi! I would like information to plan my visit to El Gran T´Zunun.",
     viewPackagesCta: "View Rates & Packages",
     slideAriaPrefix: "Go to slide",
+    prevSlideAria: "Previous slide",
+    nextSlideAria: "Next slide",
     slides: [
       {
         id: "slide-1",
-        image: "/images/hero-zipline.svg",
-        caption: "Ziplining over the Mayan jungle canopy",
+        image: "/images/hero-tirolesa.webp",
+        caption: "Zipline adventure over the jungle at El Gran T´Zunun",
       },
       {
         id: "slide-2",
-        image: "/images/senderos-selva.svg",
-        caption: "Lush jungle trails and peninsula rivers",
+        image: "/images/hero2.webp",
+        caption: "Aerial view of El Gran T´Zunun surrounded by Mayan jungle",
       },
     ],
     trustBadges: [
@@ -81,30 +83,30 @@ export const en: Dictionary = {
       "Designed to awaken all your senses. From pure adrenaline high above the treetops to agility challenges and exploration in sacred underground waters.",
     items: [
       {
-        id: "tirolesas",
-        title: "Ziplines",
-        category: "Pure Adrenaline",
-        categoryColor: "emerald",
-        description:
-          "Cross 850 meters of pure adrenaline at over 35 meters high on two continuous ziplines. Enjoy the thrill of flying at full speed with the best panoramic views of nature and 100% safe infrastructure.",
-        image: "/images/hero-zipline.svg",
-        colSpan: "two-thirds",
-        ctaText: "Ask about ziplines",
-        whatsappMessage:
-          "Hello, I want information about the Ziplines circuit at El Gran T´Zunun.",
-      },
-      {
         id: "exatlon",
         title: "Exathlon",
         category: "Physical Challenge",
         categoryColor: "secondary",
         description:
           "Test your balance and agility on our two-level hexagonal tower, suitable for kids (from 5 years old) and adults. A 100% secured aerial challenge circuit, perfect for releasing stress and enjoying as a team.",
+        image: "/images/exatlon.webp",
         iconName: "Zap",
-        colSpan: "one-third",
+        colSpan: "two-thirds",
         ctaText: "Check requirements",
         whatsappMessage:
           "Hello, I want information about the Exathlon circuit at El Gran T´Zunun.",
+      },
+      {
+        id: "tirolesas",
+        title: "Ziplines",
+        category: "Pure Adrenaline",
+        categoryColor: "emerald",
+        description:
+          "Cross 850 meters of pure adrenaline at over 35 meters high on two continuous ziplines. Enjoy the thrill of flying at full speed with the best panoramic views of nature and 100% safe infrastructure.",
+        colSpan: "one-third",
+        ctaText: "Ask about ziplines",
+        whatsappMessage:
+          "Hello, I want information about the Ziplines circuit at El Gran T´Zunun.",
       },
       {
         id: "rapel",
@@ -173,7 +175,7 @@ export const en: Dictionary = {
         categoryColor: "secondary",
         description:
           "Refresh after the adventure in our two pools designed for the whole family. A clean, comfortable, and safe space with sustainable filtration technology that cares for and optimizes the park's natural resources.",
-        image: "/images/cenote-sagrado.svg",
+        image: "/images/alberca.webp",
         colSpan: "two-thirds",
         ctaText: "See pool details",
         whatsappMessage:
@@ -708,49 +710,61 @@ export const en: Dictionary = {
   },
   lodgingSection: {
     eyebrow: "Rest in the Jungle",
-    title: "Eco-Lodging & Camping Zone",
+    title: "Lodging & Camping Area",
     description:
-      "Fall asleep to the whisper of leaves and wake up to the song of endemic birds. Rustic comfort in complete harmony with nature.",
+      "Sleep surrounded by nature without giving up comfort. Choose from our equipped rooms or experience a night under the stars.",
     checkAvailabilityCta: "Check availability on WhatsApp",
     items: [
       {
-        id: "cabana-selva",
-        title: "Jungle Comfort Cabin",
-        badge: "Rustic Cabin",
+        id: "habitacion-estandar",
+        title: "Standard Room",
+        badge: "Essential Comfort",
         badgeType: "rustic",
         description:
-          "King-size bed, air conditioning, private bathroom with hot water, and a balcony overlooking wild flora.",
+          "Comfortable, restorative stay featuring a double bed, air conditioning, and hot water. Available with breakfast, all-inclusive meals, or Zipline and Exathlon packages.",
         image:
           "https://lh3.googleusercontent.com/aida-public/AB6AXuBqbB6ew6NH8OP9Az002PLE0OFO_hCsZ8jHzH2-pedcIVe1il2cfUqyGhOO7WxyG3F_-dpb1MBPtLs4tJaLT-twMSsD_3gLQARgYHRxnz8z_9jNTCcM6G7_kwVslv_GbhejZuf95vMh2iUPgo7O9ptNIBMpd_dv8hHrJ0994VWwsMXZ_HwwdLZyD-EKehe_bNWWPaobCdqer5dQtykwYcLo_SseEPuRW6hxwTU63Wok4qMHiSKvtfb3sO_t1CRnnFH4Vg",
-        amenities: ["Air Conditioning", "Cabin Wi-Fi", "Private Terrace"],
+        amenities: [
+          "Double Bed",
+          "A/C & Hot Water",
+          "Breakfast or All-Inclusive",
+        ],
         whatsappMessage:
-          "Hi, I would like a quote for the Jungle Comfort Cabin at El Gran T´Zunun.",
+          "Hello, I would like to check availability and rates for the Standard Room at El Gran T´Zunun.",
       },
       {
-        id: "suite-glamping",
-        title: "Glamping Suite & Jacuzzi",
-        badge: "Romantic Experience",
+        id: "habitacion-suite",
+        title: "Suite Room",
+        badge: "Spacious & Family",
         badgeType: "romantic",
         description:
-          "The ultimate balance between nature and exclusivity. Private outdoor jacuzzi under the starry sky and breakfast in bed included.",
+          "Maximum comfort featuring a King-size bed, air conditioning, and hot water. Ideal for couples or families, with breakfast, all-inclusive dining, and extreme activity options.",
         image:
           "https://lh3.googleusercontent.com/aida-public/AB6AXuBs_BRBxS2U8U_Toi_WSGqUfvxRuGWVBnf1Q4P0BjrJgFNxTloMBRLxx73bwLpHfosEzUDvnLqSgtX9NKQjetES4z7YhcWR-jHSEvSz3jWAAWGg2QWXqTzBcHdN1fh247UJjnajXDR6Nj8tm0AuuuHQXTOLvzDkDe_RUWG2h5FOgfEcfb1_45SrC7xjVPmKVdbCO1qqF3pmci5Xrg8Vo_MLkx0hBCz6qHQBNh-PYR0ThHYPEFflRHHr",
-        amenities: ["Private Jacuzzi", "Gourmet Breakfast", "Welcome Drink"],
+        amenities: [
+          "King-Size Bed",
+          "A/C & Hot Water",
+          "Family Friendly",
+        ],
         whatsappMessage:
-          "Hi, I would like a quote for the Glamping Suite & Jacuzzi at El Gran T´Zunun.",
+          "Hello, I would like to check availability and rates for the Suite Room at El Gran T´Zunun.",
       },
       {
-        id: "camping-hamacas",
-        title: "Camping & Hammock Zone",
+        id: "zona-camping",
+        title: "Camping Area",
         badge: "Eco-Adventure",
         badgeType: "eco",
         description:
-          "Dedicated area with 24/7 security, eco-showers, clean restrooms, community bonfire circle, and Mayan hammock pavilion.",
+          "Sleep under the stars in a safe natural setting. Bring your own tent or rent gear for 2 to 5 guests with sleeping mats, restrooms, pool access, and special group rates.",
         image:
           "https://lh3.googleusercontent.com/aida-public/AB6AXuA1J09fU08SVyz2FvuLQo3bqARfCZm4qBiu1vVD0DFI_CYUVL-c6US28xue5O1tvwz_0AOtqL-BwHzxB4BH3bnr4SxaFOfW9EF4YfYSwwvb6uwiwfvfMuNpCIuMKw4CAdljHTdxEgXLMeH4Y_L463ZqgZ5fijKMwnFAJRMOHVB7Kbvi00CiJKrduURbusLjltJwuZAhEg81N7BdAFjiSRYHN2xpI7ODYaJwAIkd-oGhCWkafil07qBv",
-        amenities: ["24/7 Security", "Restrooms & Showers", "Night Bonfire"],
+        amenities: [
+          "Tent Rental (2–5 Guests)",
+          "Pool & Restrooms",
+          "Groups & Scouts",
+        ],
         whatsappMessage:
-          "Hi, I would like information and to reserve a spot in the Camping & Hammock Zone at El Gran T´Zunun.",
+          "Hello, I would like information and to book a spot in the Camping Area at El Gran T´Zunun.",
       },
     ],
   },
