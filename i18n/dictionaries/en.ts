@@ -47,16 +47,18 @@ export const en: Dictionary = {
       "Hi! I would like information to plan my visit to El Gran T´Zunun.",
     viewPackagesCta: "View Rates & Packages",
     slideAriaPrefix: "Go to slide",
+    prevSlideAria: "Previous slide",
+    nextSlideAria: "Next slide",
     slides: [
       {
         id: "slide-1",
-        image: "/images/hero-zipline.svg",
-        caption: "Ziplining over the Mayan jungle canopy",
+        image: "/images/hero-tirolesa.webp",
+        caption: "Zipline adventure over the jungle at El Gran T´Zunun",
       },
       {
         id: "slide-2",
-        image: "/images/senderos-selva.svg",
-        caption: "Lush jungle trails and peninsula rivers",
+        image: "/images/hero2.webp",
+        caption: "Aerial view of El Gran T´Zunun surrounded by Mayan jungle",
       },
     ],
     trustBadges: [
@@ -81,30 +83,30 @@ export const en: Dictionary = {
       "Designed to awaken all your senses. From pure adrenaline high above the treetops to agility challenges and exploration in sacred underground waters.",
     items: [
       {
-        id: "tirolesas",
-        title: "Ziplines",
-        category: "Pure Adrenaline",
-        categoryColor: "emerald",
-        description:
-          "Cross 850 meters of pure adrenaline at over 35 meters high on two continuous ziplines. Enjoy the thrill of flying at full speed with the best panoramic views of nature and 100% safe infrastructure.",
-        image: "/images/hero-zipline.svg",
-        colSpan: "two-thirds",
-        ctaText: "Ask about ziplines",
-        whatsappMessage:
-          "Hello, I want information about the Ziplines circuit at El Gran T´Zunun.",
-      },
-      {
         id: "exatlon",
         title: "Exathlon",
         category: "Physical Challenge",
         categoryColor: "secondary",
         description:
           "Test your balance and agility on our two-level hexagonal tower, suitable for kids (from 5 years old) and adults. A 100% secured aerial challenge circuit, perfect for releasing stress and enjoying as a team.",
+        image: "/images/exatlon.webp",
         iconName: "Zap",
-        colSpan: "one-third",
+        colSpan: "two-thirds",
         ctaText: "Check requirements",
         whatsappMessage:
           "Hello, I want information about the Exathlon circuit at El Gran T´Zunun.",
+      },
+      {
+        id: "tirolesas",
+        title: "Ziplines",
+        category: "Pure Adrenaline",
+        categoryColor: "emerald",
+        description:
+          "Cross 850 meters of pure adrenaline at over 35 meters high on two continuous ziplines. Enjoy the thrill of flying at full speed with the best panoramic views of nature and 100% safe infrastructure.",
+        colSpan: "one-third",
+        ctaText: "Ask about ziplines",
+        whatsappMessage:
+          "Hello, I want information about the Ziplines circuit at El Gran T´Zunun.",
       },
       {
         id: "rapel",
@@ -173,7 +175,7 @@ export const en: Dictionary = {
         categoryColor: "secondary",
         description:
           "Refresh after the adventure in our two pools designed for the whole family. A clean, comfortable, and safe space with sustainable filtration technology that cares for and optimizes the park's natural resources.",
-        image: "/images/cenote-sagrado.svg",
+        image: "/images/alberca.webp",
         colSpan: "two-thirds",
         ctaText: "See pool details",
         whatsappMessage:
@@ -708,83 +710,136 @@ export const en: Dictionary = {
   },
   lodgingSection: {
     eyebrow: "Rest in the Jungle",
-    title: "Eco-Lodging & Camping Zone",
+    title: "Lodging & Camping Area",
     description:
-      "Fall asleep to the whisper of leaves and wake up to the song of endemic birds. Rustic comfort in complete harmony with nature.",
+      "Sleep surrounded by nature without giving up comfort. Choose from our equipped rooms or experience a night under the stars.",
     checkAvailabilityCta: "Check availability on WhatsApp",
     items: [
       {
-        id: "cabana-selva",
-        title: "Jungle Comfort Cabin",
-        badge: "Rustic Cabin",
+        id: "habitacion-estandar",
+        title: "Standard Room",
+        badge: "Essential Comfort",
         badgeType: "rustic",
         description:
-          "King-size bed, air conditioning, private bathroom with hot water, and a balcony overlooking wild flora.",
+          "Comfortable, restorative stay featuring a double bed, air conditioning, and hot water. Available with breakfast, all-inclusive meals, or Zipline and Exathlon packages.",
         image:
           "https://lh3.googleusercontent.com/aida-public/AB6AXuBqbB6ew6NH8OP9Az002PLE0OFO_hCsZ8jHzH2-pedcIVe1il2cfUqyGhOO7WxyG3F_-dpb1MBPtLs4tJaLT-twMSsD_3gLQARgYHRxnz8z_9jNTCcM6G7_kwVslv_GbhejZuf95vMh2iUPgo7O9ptNIBMpd_dv8hHrJ0994VWwsMXZ_HwwdLZyD-EKehe_bNWWPaobCdqer5dQtykwYcLo_SseEPuRW6hxwTU63Wok4qMHiSKvtfb3sO_t1CRnnFH4Vg",
-        amenities: ["Air Conditioning", "Cabin Wi-Fi", "Private Terrace"],
+        amenities: [
+          "Double Bed",
+          "A/C & Hot Water",
+          "Breakfast or All-Inclusive",
+        ],
         whatsappMessage:
-          "Hi, I would like a quote for the Jungle Comfort Cabin at El Gran T´Zunun.",
+          "Hello, I would like to check availability and rates for the Standard Room at El Gran T´Zunun.",
       },
       {
-        id: "suite-glamping",
-        title: "Glamping Suite & Jacuzzi",
-        badge: "Romantic Experience",
+        id: "habitacion-suite",
+        title: "Suite Room",
+        badge: "Spacious & Family",
         badgeType: "romantic",
         description:
-          "The ultimate balance between nature and exclusivity. Private outdoor jacuzzi under the starry sky and breakfast in bed included.",
+          "Maximum comfort featuring a King-size bed, air conditioning, and hot water. Ideal for couples or families, with breakfast, all-inclusive dining, and extreme activity options.",
         image:
           "https://lh3.googleusercontent.com/aida-public/AB6AXuBs_BRBxS2U8U_Toi_WSGqUfvxRuGWVBnf1Q4P0BjrJgFNxTloMBRLxx73bwLpHfosEzUDvnLqSgtX9NKQjetES4z7YhcWR-jHSEvSz3jWAAWGg2QWXqTzBcHdN1fh247UJjnajXDR6Nj8tm0AuuuHQXTOLvzDkDe_RUWG2h5FOgfEcfb1_45SrC7xjVPmKVdbCO1qqF3pmci5Xrg8Vo_MLkx0hBCz6qHQBNh-PYR0ThHYPEFflRHHr",
-        amenities: ["Private Jacuzzi", "Gourmet Breakfast", "Welcome Drink"],
+        amenities: [
+          "King-Size Bed",
+          "A/C & Hot Water",
+          "Family Friendly",
+        ],
         whatsappMessage:
-          "Hi, I would like a quote for the Glamping Suite & Jacuzzi at El Gran T´Zunun.",
+          "Hello, I would like to check availability and rates for the Suite Room at El Gran T´Zunun.",
       },
       {
-        id: "camping-hamacas",
-        title: "Camping & Hammock Zone",
+        id: "zona-camping",
+        title: "Camping Area",
         badge: "Eco-Adventure",
         badgeType: "eco",
         description:
-          "Dedicated area with 24/7 security, eco-showers, clean restrooms, community bonfire circle, and Mayan hammock pavilion.",
+          "Sleep under the stars in a safe natural setting. Bring your own tent or rent gear for 2 to 5 guests with sleeping mats, restrooms, pool access, and special group rates.",
         image:
           "https://lh3.googleusercontent.com/aida-public/AB6AXuA1J09fU08SVyz2FvuLQo3bqARfCZm4qBiu1vVD0DFI_CYUVL-c6US28xue5O1tvwz_0AOtqL-BwHzxB4BH3bnr4SxaFOfW9EF4YfYSwwvb6uwiwfvfMuNpCIuMKw4CAdljHTdxEgXLMeH4Y_L463ZqgZ5fijKMwnFAJRMOHVB7Kbvi00CiJKrduURbusLjltJwuZAhEg81N7BdAFjiSRYHN2xpI7ODYaJwAIkd-oGhCWkafil07qBv",
-        amenities: ["24/7 Security", "Restrooms & Showers", "Night Bonfire"],
+        amenities: [
+          "Tent Rental (2–5 Guests)",
+          "Pool & Restrooms",
+          "Groups & Scouts",
+        ],
         whatsappMessage:
-          "Hi, I would like information and to reserve a spot in the Camping & Hammock Zone at El Gran T´Zunun.",
+          "Hello, I would like information and to book a spot in the Camping Area at El Gran T´Zunun.",
       },
     ],
   },
   gastronomySection: {
-    imageAlt:
-      "Family and friends sharing a countryside meal at El Gran T´Zunun",
-    floatingTagTitle: "100% Mayan Flavor",
-    floatingTagDesc:
-      "Slow-cooked over firewood with fresh local ingredients.",
-    eyebrow: "Authentic Gastronomy",
+    eyebrow: "Local & Regional Gastronomy",
     title: "Traditional Flavors Surrounded by Nature",
     description:
-      "Nothing complements a day of adventure better than traditional Yucatecan cuisine. Our cooks from neighboring communities prepare ancestral recipes using freshly nixtamalized corn and pure achiote marinades.",
-    ctaText: "Check today's menu via WhatsApp",
+      "The park features an on-site restaurant that primarily promotes local and regional gastronomy, alongside our own orchard where we harvest fruits for our fresh flavored waters as well as natural supplies and ingredients for cooking.",
+    floatingTagTitle: "Orchard to Table",
+    floatingTagDesc:
+      "Fresh fruits for flavored waters and ingredients grown right in the park.",
+    hoursLabel: "Restaurant Hours",
+    hoursSummary:
+      "Breakfast 8:00–11:00 a.m. · Lunch 1:00–4:00 p.m. · Dinner 7:00–10:00 p.m.",
+    previewBadge: "Click to enlarge",
+    viewMenuBtn: "View Full Menu",
+    downloadMenuBtn: "Download Menu (PDF)",
+    pdfUrl: "/menus/menu-el-gran-tzunun.pdf",
+    pdfDownloadName: "Menu-Restaurante-El-Gran-Tzunun.pdf",
+    ctaText: "Ask on WhatsApp",
     ctaWhatsappMsg:
-      "Hi! I would like to see today's restaurant menu and buffet options at El Gran T´Zunun.",
+      "Hi! I would like information about the restaurant and dining options at El Gran T´Zunun.",
+    modal: {
+      title: "Restaurant Menu",
+      subtitle: "Local & regional cuisine with ingredients from our orchard",
+      closeAria: "Close menu viewer",
+      prevPageAria: "Previous menu page",
+      nextPageAria: "Next menu page",
+      zoomInLabel: "Zoom in",
+      zoomOutLabel: "Fit to screen",
+      downloadPdfLabel: "Download Full PDF",
+      downloadPageLabel: "Save image",
+      pageIndicator: "Page",
+      ofLabel: "of",
+    },
+    menuPages: [
+      {
+        id: "menu-1",
+        label: "Menu 1",
+        shortTitle: "Breakfasts, Starters & Specialties",
+        subtitle: "Breakfast · Starters · Salads · Made to Order · Vegan",
+        image: "/images/menu-1.webp",
+        width: 750,
+        height: 1090,
+        downloadName: "Menu-1-El-Gran-Tzunun.webp",
+      },
+      {
+        id: "menu-2",
+        label: "Menu 2",
+        shortTitle: "Prime Cuts, Seafood, Regional & Drinks",
+        subtitle: "Steaks · Seafood · Campechano · Kids · Refreshing Drinks",
+        image: "/images/menu-2.webp",
+        width: 750,
+        height: 1098,
+        downloadName: "Menu-2-El-Gran-Tzunun.webp",
+      },
+    ],
     pillars: [
       {
-        title: "Countryside Breakfasts",
+        title: "Breakfast & À la Carte",
         description:
-          "Fresh chilaquiles, eggs to order, seasonal fruit, and freshly brewed spiced pot coffee.",
+          "Motuleño and T´zunun-style eggs, chilaquiles, traditional poc-chuc, prime cuts, seafood, and vegan options.",
         iconName: "Coffee",
       },
       {
-        title: "Regional Buffet",
+        title: "Local & Regional Cuisine",
         description:
-          "Slow-roasted cochinita pibil, grilled poc chuc, and traditional pork with black beans.",
+          "Traditional Campechano daily dishes: pork with black beans, cochinita pibil, ti-kin-xic fish, and three-meat stew.",
         iconName: "Utensils",
       },
       {
-        title: "Bonfire Dinners",
+        title: "From Our Park Orchard",
         description:
-          "Open-air grill, fresh botanical mixology, and artisanal Mayan hot chocolate.",
-        iconName: "Flame",
+          "Fresh fruit waters made from our orchard harvest alongside natural, locally grown cooking ingredients.",
+        iconName: "Sprout",
       },
     ],
   },
@@ -806,8 +861,9 @@ export const en: Dictionary = {
     directContactMsg:
       "Hi, I would like contact information and directions to El Gran T´Zunun.",
     location: "Location",
-    instagramMsg: "Hi, I would like to follow your news and activities.",
-    facebookMsg: "Hi, I saw you on Facebook and would like to know more.",
+    locationAria: "View El Gran T´Zunun location on Google Maps",
+    instagramAria: "Visit El Gran T´Zunun official Instagram",
+    facebookAria: "Visit El Gran T´Zunun official Facebook",
   },
   floatingWhatsapp: {
     ariaRegion: "Direct WhatsApp contact",
