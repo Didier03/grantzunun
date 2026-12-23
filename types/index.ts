@@ -222,6 +222,17 @@ export interface GastronomyPillar {
   iconName: string;
 }
 
+export interface GastronomyMenuPage {
+  id: string;
+  label: string;
+  shortTitle: string;
+  subtitle: string;
+  image: string;
+  width: number;
+  height: number;
+  downloadName: string;
+}
+
 export interface ExperienceItem {
   id: string;
   title: string;

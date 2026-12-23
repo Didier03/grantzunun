@@ -2,6 +2,7 @@ import {
   ParkActivity,
   LodgingOption,
   GastronomyPillar,
+  GastronomyMenuPage,
   ExperienceItem,
   PackageCategory,
   PackageId,
@@ -782,36 +783,77 @@ export const es = {
     ] as LodgingOption[],
   },
   gastronomySection: {
-    imageAlt:
-      "Familia y amigos compartiendo una comida campestre en El Gran T´Zunun",
-    floatingTagTitle: "Sazón Maya 100%",
-    floatingTagDesc:
-      "Cocinada a fuego lento con leña e ingredientes locales.",
-    eyebrow: "Gastronomía Auténtica",
+    eyebrow: "Gastronomía Local y Regional",
     title: "Sabores Tradicionales en Medio de la Naturaleza",
     description:
-      "Nada complementa mejor un día de aventura que el sazón yucateco tradicional. Nuestras cocineras de comunidades vecinas elaboran recetas ancestrales con maíz recién nixtamalizado y marinados de achiote puro.",
-    ctaText: "Consultar menú de hoy vía WhatsApp",
+      "El parque cuenta con un restaurante que promueve principalmente la gastronomía local y regional, además de un huerto propio de donde se obtienen algunas de las frutas para la elaboración de nuestras aguas de sabores, así como insumos e ingredientes frescos para cocinar.",
+    floatingTagTitle: "Del Huerto a tu Mesa",
+    floatingTagDesc:
+      "Frutas para aguas de sabores e ingredientes cosechados en el parque.",
+    hoursLabel: "Horarios del Restaurante",
+    hoursSummary:
+      "Desayuno 8:00–11:00 a.m. · Almuerzo 1:00–4:00 p.m. · Cena 7:00–10:00 p.m.",
+    previewBadge: "Clic para ampliar",
+    viewMenuBtn: "Ver Menú Completo",
+    downloadMenuBtn: "Descargar Menú (PDF)",
+    pdfUrl: "/menus/menu-el-gran-tzunun.pdf",
+    pdfDownloadName: "Menu-Restaurante-El-Gran-Tzunun.pdf",
+    ctaText: "Consultar por WhatsApp",
     ctaWhatsappMsg:
-      "¡Hola! Quisiera conocer el menú de hoy del restaurante y opciones de buffet en El Gran T´Zunun.",
+      "¡Hola! Quisiera información sobre el restaurante y opciones de alimentos en El Gran T´Zunun.",
+    modal: {
+      title: "Menú del Restaurante",
+      subtitle: "Gastronomía local, regional e ingredientes de nuestro huerto",
+      closeAria: "Cerrar visor de menú",
+      prevPageAria: "Página anterior del menú",
+      nextPageAria: "Siguiente página del menú",
+      zoomInLabel: "Ampliar lectura",
+      zoomOutLabel: "Ajustar a pantalla",
+      downloadPdfLabel: "Descargar PDF Completo",
+      downloadPageLabel: "Guardar imagen",
+      pageIndicator: "Página",
+      ofLabel: "de",
+    },
+    menuPages: [
+      {
+        id: "menu-1",
+        label: "Menú 1",
+        shortTitle: "Desayunos, Entradas y Especialidades",
+        subtitle: "Desayunador · Entradas · Ensaladas · Al Momento · Vegano",
+        image: "/images/menu-1.webp",
+        width: 750,
+        height: 1090,
+        downloadName: "Menu-1-El-Gran-Tzunun.webp",
+      },
+      {
+        id: "menu-2",
+        label: "Menú 2",
+        shortTitle: "Cortes, Mariscos, Regional y Bebidas",
+        subtitle: "Ejecutivo · Pescador · Campechano · Infantil · Hidratante",
+        image: "/images/menu-2.webp",
+        width: 750,
+        height: 1098,
+        downloadName: "Menu-2-El-Gran-Tzunun.webp",
+      },
+    ] as GastronomyMenuPage[],
     pillars: [
       {
-        title: "Desayunos Campestres",
+        title: "Desayunador y A la Carta",
         description:
-          "Chilaquiles frescos, huevos al gusto, fruta de temporada y café de olla recién colado.",
+          "Huevos motuleños y estilo T´zunun, chilaquiles, poc-chuc tradicional, cortes, mariscos y opciones veganas.",
         iconName: "Coffee",
       },
       {
-        title: "Buffet Regional",
+        title: "Sazón Local y Regional",
         description:
-          "Cochinita pibil enterrada, poc chuc a las brasas y frijol con puerco tradicional.",
+          "Platillos tradicionales campechanos cocinados al día: frijol con puerco, cochinita pibil, ti-kin-xic y puchero.",
         iconName: "Utensils",
       },
       {
-        title: "Cenas con Fogata",
+        title: "Cosecha de Nuestro Huerto",
         description:
-          "Parrillada al aire libre, mixología fresca y chocolate caliente artesanal.",
-        iconName: "Flame",
+          "Aguas frescas de sabores elaboradas con frutas del huerto del parque e insumos naturales para cocinar.",
+        iconName: "Sprout",
       },
     ] as GastronomyPillar[],
   },
@@ -833,8 +875,9 @@ export const es = {
     directContactMsg:
       "Hola, quisiera información de contacto y cómo llegar a El Gran T´Zunun.",
     location: "Ubicación",
-    instagramMsg: "Hola, quiero seguir sus novedades y actividades.",
-    facebookMsg: "Hola, los vi en Facebook y quiero saber más.",
+    locationAria: "Ver ubicación de El Gran T´Zunun en Google Maps",
+    instagramAria: "Visitar Instagram oficial de El Gran T´Zunun",
+    facebookAria: "Visitar Facebook oficial de El Gran T´Zunun",
   },
   floatingWhatsapp: {
     ariaRegion: "Contacto directo por WhatsApp",

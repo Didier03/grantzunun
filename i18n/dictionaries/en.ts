@@ -769,36 +769,77 @@ export const en: Dictionary = {
     ],
   },
   gastronomySection: {
-    imageAlt:
-      "Family and friends sharing a countryside meal at El Gran T´Zunun",
-    floatingTagTitle: "100% Mayan Flavor",
-    floatingTagDesc:
-      "Slow-cooked over firewood with fresh local ingredients.",
-    eyebrow: "Authentic Gastronomy",
+    eyebrow: "Local & Regional Gastronomy",
     title: "Traditional Flavors Surrounded by Nature",
     description:
-      "Nothing complements a day of adventure better than traditional Yucatecan cuisine. Our cooks from neighboring communities prepare ancestral recipes using freshly nixtamalized corn and pure achiote marinades.",
-    ctaText: "Check today's menu via WhatsApp",
+      "The park features an on-site restaurant that primarily promotes local and regional gastronomy, alongside our own orchard where we harvest fruits for our fresh flavored waters as well as natural supplies and ingredients for cooking.",
+    floatingTagTitle: "Orchard to Table",
+    floatingTagDesc:
+      "Fresh fruits for flavored waters and ingredients grown right in the park.",
+    hoursLabel: "Restaurant Hours",
+    hoursSummary:
+      "Breakfast 8:00–11:00 a.m. · Lunch 1:00–4:00 p.m. · Dinner 7:00–10:00 p.m.",
+    previewBadge: "Click to enlarge",
+    viewMenuBtn: "View Full Menu",
+    downloadMenuBtn: "Download Menu (PDF)",
+    pdfUrl: "/menus/menu-el-gran-tzunun.pdf",
+    pdfDownloadName: "Menu-Restaurante-El-Gran-Tzunun.pdf",
+    ctaText: "Ask on WhatsApp",
     ctaWhatsappMsg:
-      "Hi! I would like to see today's restaurant menu and buffet options at El Gran T´Zunun.",
+      "Hi! I would like information about the restaurant and dining options at El Gran T´Zunun.",
+    modal: {
+      title: "Restaurant Menu",
+      subtitle: "Local & regional cuisine with ingredients from our orchard",
+      closeAria: "Close menu viewer",
+      prevPageAria: "Previous menu page",
+      nextPageAria: "Next menu page",
+      zoomInLabel: "Zoom in",
+      zoomOutLabel: "Fit to screen",
+      downloadPdfLabel: "Download Full PDF",
+      downloadPageLabel: "Save image",
+      pageIndicator: "Page",
+      ofLabel: "of",
+    },
+    menuPages: [
+      {
+        id: "menu-1",
+        label: "Menu 1",
+        shortTitle: "Breakfasts, Starters & Specialties",
+        subtitle: "Breakfast · Starters · Salads · Made to Order · Vegan",
+        image: "/images/menu-1.webp",
+        width: 750,
+        height: 1090,
+        downloadName: "Menu-1-El-Gran-Tzunun.webp",
+      },
+      {
+        id: "menu-2",
+        label: "Menu 2",
+        shortTitle: "Prime Cuts, Seafood, Regional & Drinks",
+        subtitle: "Steaks · Seafood · Campechano · Kids · Refreshing Drinks",
+        image: "/images/menu-2.webp",
+        width: 750,
+        height: 1098,
+        downloadName: "Menu-2-El-Gran-Tzunun.webp",
+      },
+    ],
     pillars: [
       {
-        title: "Countryside Breakfasts",
+        title: "Breakfast & À la Carte",
         description:
-          "Fresh chilaquiles, eggs to order, seasonal fruit, and freshly brewed spiced pot coffee.",
+          "Motuleño and T´zunun-style eggs, chilaquiles, traditional poc-chuc, prime cuts, seafood, and vegan options.",
         iconName: "Coffee",
       },
       {
-        title: "Regional Buffet",
+        title: "Local & Regional Cuisine",
         description:
-          "Slow-roasted cochinita pibil, grilled poc chuc, and traditional pork with black beans.",
+          "Traditional Campechano daily dishes: pork with black beans, cochinita pibil, ti-kin-xic fish, and three-meat stew.",
         iconName: "Utensils",
       },
       {
-        title: "Bonfire Dinners",
+        title: "From Our Park Orchard",
         description:
-          "Open-air grill, fresh botanical mixology, and artisanal Mayan hot chocolate.",
-        iconName: "Flame",
+          "Fresh fruit waters made from our orchard harvest alongside natural, locally grown cooking ingredients.",
+        iconName: "Sprout",
       },
     ],
   },
@@ -820,8 +861,9 @@ export const en: Dictionary = {
     directContactMsg:
       "Hi, I would like contact information and directions to El Gran T´Zunun.",
     location: "Location",
-    instagramMsg: "Hi, I would like to follow your news and activities.",
-    facebookMsg: "Hi, I saw you on Facebook and would like to know more.",
+    locationAria: "View El Gran T´Zunun location on Google Maps",
+    instagramAria: "Visit El Gran T´Zunun official Instagram",
+    facebookAria: "Visit El Gran T´Zunun official Facebook",
   },
   floatingWhatsapp: {
     ariaRegion: "Direct WhatsApp contact",
